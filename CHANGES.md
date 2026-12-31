@@ -4,6 +4,10 @@ moodle-local_maintenance_livecheck
 Changes
 -------
 
+### Unreleased
+
+* 2026-12-31 - Align README.md and SECURITY.md with our organization's revised documentation standards.
+
 ### v4.5-r6
 
 * 2026-11-18 - Bugfix: Support live check time slots which span midnight (i.e. where the end time is earlier than the start time). Up to now, the live check was silently never performed with such a configuration. Such a time slot belongs to the weekday on which it starts.
